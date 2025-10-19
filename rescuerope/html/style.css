@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.rope-container {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 320px;
+    background: linear-gradient(135deg, rgba(20, 20, 30, 0.95), rgba(30, 30, 45, 0.95));
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 165, 0, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    animation: slideIn 0.3s ease;
+}
+
+.rope-container.hidden {
+    display: none;
+}
+
+.rope-container.left {
+    left: 20px;
+}
+
+.rope-container.right {
+    right: 20px;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50%) translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+.rope-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255, 165, 0, 0.1);
+    background: rgba(255, 165, 0, 0.05);
+}
+
+.rope-icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.rope-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ff9500;
+    letter-spacing: 1px;
+}
+
+.rope-content {
+    padding: 20px;
+}
+
+.rope-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 8px 0;
+}
+
+.info-label {
+    font-size: 14px;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.info-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ff9500;
+}
+
+.rope-progress {
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #10b981, #34d399);
+    transition: width 0.3s ease, background 0.3s ease;
+    border-radius: 5px;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #aaa;
+}
+
+.rope-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.control-item {
+    text-align: center;
+    padding: 12px 8px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 165, 0, 0.2);
+    transition: all 0.2s ease;
+}
+
+.control-item:hover {
+    background: rgba(255, 165, 0, 0.1);
+    border-color: rgba(255, 165, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+.control-key {
+    background: linear-gradient(135deg, #ff9500, #ff6b00);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    box-shadow: 0 2px 8px rgba(255, 149, 0, 0.3);
+}
+
+.control-label {
+    color: #bbb;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.rope-footer {
+    padding: 10px 20px;
+    background: rgba(0, 0, 0, 0.15);
+    border-top: 1px solid rgba(255, 165, 0, 0.1);
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    color: #10b981;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    margin-right: 5px;
+    box-shadow: 0 0 5px #10b981;
+}

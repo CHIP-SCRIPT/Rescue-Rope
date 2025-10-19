@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescue Rope UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ropeUI" class="rope-container hidden">
+        <div class="rope-header">
+            <div class="rope-icon">⛓️</div>
+            <div class="rope-title">RESCUE ROPE</div>
+        </div>
+        
+        <div class="rope-content">
+            <div class="rope-info">
+                <div class="info-label">Length</div>
+                <div class="info-value">
+                    <span id="currentLength">10</span>m
+                </div>
+            </div>
+            
+            <div class="rope-progress">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <div class="progress-labels">
+                    <span>0m</span>
+                    <span id="maxLength">100m</span>
+                </div>
+            </div>
+            
+            <div class="rope-controls">
+                <div class="control-item">
+                    <div class="control-key">PG UP</div>
+                    <div class="control-label">Retract</div>
+                </div>
+                <div class="control-item">
+                    <div class="control-key">PG DOWN</div>
+                    <div class="control-label">Extend</div>
+                </div>
+                <div class="control-item">
+                    <div class="control-key">E</div>
+                    <div class="control-label">Attach</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="rope-footer">
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span>ACTIVE</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
